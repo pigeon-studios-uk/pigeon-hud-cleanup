@@ -14,6 +14,7 @@
 
   <p>
     <a href="https://github.com/pigeon-studios-uk/pigeon-hud-cleanup/releases/latest"><strong>Download</strong></a> ·
+    <a href="https://pigeonstudios.co.uk/free/pigeon-hud-cleanup/">Website</a> ·
     <a href="#installation">Install</a> ·
     <a href="#configuration">Configure</a> ·
     <a href="CHANGELOG.md">Changelog</a> ·
